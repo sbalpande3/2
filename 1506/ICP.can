@@ -1,0 +1,14 @@
+/*@!Encoding:1252*/
+includes
+{
+  
+}
+
+variables
+{
+  
+}
+on message BCMMessage
+{
+  @Indicator::Sys_ICP = this.BCM_Signal;
+}
